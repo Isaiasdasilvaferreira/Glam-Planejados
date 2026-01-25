@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glam Planejados | Móveis Planejados em São Paulo</title>
+    <link rel="shortcut icon" type="image/x-icon" href="./Imagens/Glam Planejados (Logo).ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./Styles/index.css">
+    <link rel="stylesheet" href="./Styles/responsividade.css">
+    <link rel="stylesheet" href="./Styles/sidebar.css">
+    <link rel="stylesheet" href="./Styles/mapa.css">
+    <link rel="stylesheet" href="./Styles/navbar.css">
+    <link rel="stylesheet" href="./Styles/processos.css">
+    <link rel="stylesheet" href="./Styles/index2.css">
+</head>
+
+<body>
+    <!-- Header / Primeira dobra -->
+    <header class="hero-section">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo-container">
+                    <h1 class="logo">GLAM <span class="gold-text">PLANEJADOS</span></h1>
+                </div>
+                <div class="nav-links">
+                    <a href="#sobre" class="nav-link">Sobre Nós</a>
+                    <a href="#galeria" class="nav-link">Galeria</a>
+                    <a href="#processo" class="nav-link">Processo</a>
+                    <a href="#contato" class="nav-link">Contato</a>
+                </div>
+                <div class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </nav>
+
+        <div class="container hero-content">
+            <div class="hero-text">
+                <div class="hero-badge">
+                    <span>Design de Luxo</span>
+                </div>
+                <h2 class="hero-headline">Transforme seu espaço com <span class="gold-text">elegância</span> e <span
+                        class="gold-text">sofisticação</span></h2>
+                <p class="hero-subtitle">Projetos planejados exclusivos que combinam funcionalidade e design premium
+                    para criar ambientes únicos e memoráveis.</p>
+                <div class="hero-features">
+                    <div class="feature-item">
+                        <i class="fas fa-check-circle gold-text"></i>
+                        <span>Projetos Personalizados</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-check-circle gold-text"></i>
+                        <span>Materiais Premium</span>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-check-circle gold-text"></i>
+                        <span>Garantia de Qualidade</span>
+                    </div>
+                </div>
+                <div class="whatsapp-btn-container">
+                    <a href="https://wa.me/5511980488299" class="whatsapp-btn hero-whatsapp-btn">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>Solicite um Orçamento</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-form">
+                <div class="form-header">
+                    <div class="form-icon">
+                        <i class="fas fa-pen-nib"></i>
+                    </div>
+                    <h3>
+                        Solicite um <span class="gold-text">Orçamento</span> Personalizado
+                    </h3>
+                    <p>
+                        <span class="white-text">Preencha o formulário e nossa equipe entrará em contato para criar o
+                            projeto dos seus sonhos</span>
+                    </p>
+                </div>
+                <form id="mainForm" class="contact-form">
+                    <div class="form-group">
+                        <label for="nome">Nome completo </label>
+                        <input type="text" id="nome" name="nome" required placeholder="Seu nome completo">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="whatsapp">WhatsApp </label>
+                            <input type="tel" id="whatsapp" name="whatsapp" required placeholder="(00) 00000-0000">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">E-mail </label>
+                            <input type="email" id="email" name="email" required placeholder="seu@email.com">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="cidade">Cidade </label>
+                            <input type="text" id="cidade" name="cidade" required placeholder="Sua cidade">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="ambiente">Ambiente </label>
+                            <select id="ambiente" name="ambiente" required>
+                                <option value="" disabled selected>Selecione um ambiente</option>
+                                <option value="cozinha">Cozinha</option>
+                                <option value="quarto">Quarto</option>
+                                <option value="sala">Sala</option>
+                                <option value="espaco-gourmet">Espaço Gourmet</option>
+                                <option value="casa-completa">Casa Completa</option>
+                                <option value="outro">Outro</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="projeto">Sobre o projeto </label>
+                        <textarea id="projeto" name="projeto" rows="4" required
+                            placeholder="Descreva seu projeto, ideias, medidas aproximadas e qualquer informação importante..."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        <i class="fab fa-whatsapp"></i> Enviar para WhatsApp
+                    </button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Sobre nós -->
+        <section id="sobre" class="section sobre-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Sobre Nós</h2>
+                </div>
+
+                <div class="sobre-content">
+                    <div class="sobre-text">
+                        <h3 class="sobre-title">
+                            Há <span class="gold-text">mais</span> de 15 anos <span class="gold-text">criando</span>
+                            ambientes <span class="gold-text">exclusivos</span>
+                        </h3>
+                        <p class="sobre-desc">A Glam Planejados nasceu da paixão por design de interiores e do
+                            compromisso com a excelência em cada detalhe. Especializamo-nos em criar móveis
+                            planejados
+                            que unem funcionalidade, durabilidade e sofisticação.</p>
+                        <p class="sobre-desc">Nossa missão é transformar espaços comuns em ambientes
+                            extraordinários,
+                            oferecendo soluções personalizadas que refletem a personalidade e o estilo de vida
+                            de cada
+                            cliente.</p>
+
+                        <div class="sobre-stats">
+                            <div class="stat-item">
+                                <div class="stat-number gold-text">+50</div>
+                                <span class="white-text">Projetos Realizados</span>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number gold-text">15+</div>
+                                <span class="white-text">Anos de Experiência</span>
+                            </div>
+                            <div class="stat-item">
+                                <div class="stat-number gold-text">100%</div>
+                                <span class="white-text">Satisfação do Cliente</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sobre-image">
+                        <div class="image-frame">
+                            <div class="image-placeholder">
+                                <div id="carouselExample" class="carousel slide" data-bs-ride="carousel">
+                                    <div class="carousel-inner">
+                                        <div class="carousel-item active">
+                                            <img src="./Imagens/Cozinha-Planejada.png" class="d-block w-100"
+                                                alt="Cozinha Planejada">
+                                        </div>
+                                        <div class="carousel-item">
+                                            <img src="./Imagens/Gourmet.jpg" class="d-block w-100" alt="Gourmet">
+                                        </div>
+                                        <div class="carousel-item">
+                                            <img src="./Imagens/Sala.png" class="d-block w-100" alt="Sala">
+                                        </div>
+                                    </div>
+                                    <button class="carousel-control-prev" type="button"
+                                        data-bs-target="#carouselExample" data-bs-slide="prev">
+                                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                        <span class="visually-hidden">Previous</span>
+                                    </button>
+                                    <button class="carousel-control-next" type="button"
+                                        data-bs-target="#carouselExample" data-bs-slide="next">
+                                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                        <span class="visually-hidden">Next</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="image-credit">
+                                <i class="fas fa-award"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sobre-features">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-ruler-combined"></i>
+                        </div>
+                        <h4>
+                            <span class="gold-text">Projetos Personalizados</span>
+                        </h4>
+                        <p>
+                            <span class="white-text"> Cada projeto é desenvolvido exclusivamente para atender às
+                                necessidades e estilo do cliente.</span>
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <h4>
+                            <span class="gold-text">Alta Qualidade</span>
+                        </h4>
+                        <p>
+                            <span class="white-text">Utilizamos apenas os melhores materiais e técnicas de
+                                fabricação do
+                                mercado.</span>
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-user-check"></i>
+                        </div>
+                        <h4>
+                            <span class="gold-text">Atendimento Personalizado</span>
+                        </h4>
+                        <p>
+                            <span class="white-text">Acompanhamos cada etapa do processo, desde o projeto até a
+                                instalação final.</span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galeria -->
+        <section id="galeria" class="section galeria-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Galeria de Projetos</h2>
+                </div>
+
+                <div class="galeria-grid">
+                    <div class="galeria-item">
+                        <div class="galeria-image"
+                            style="background-image: url('./Imagens/Cozinha-Planejada.png'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+                            <div class="image-overlay">
+                                <h4>Cozinha Planejada</h4>
+                                <p>Cozinha planejada com design moderno e iluminação integrada.</p>
+                                <a href="https://www.instagram.com/reel/DHmHqymRoY0/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" class="galeria-btn">Ver Detalhes</a>
+                            </div>
+                        </div>
+                        <div class="galeria-info">
+                            <h4>Cozinha Planejada</h4>
+                            <div class="galeria-tags">
+                                <span class="tag">Design Moderno</span>
+                                <span class="tag">Móveis Personalizados</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="galeria-item">
+                        <div class="galeria-image"
+                            style="background-image:  url(./Imagens/Quarto.png); background-size: cover; background-position: center; background-repeat: no-repeat;">
+                            <div class="image-overlay">
+                                <h4>Quarto Infantil</h4>
+                                <p>Quarto infantil personalizado com guarda-roupa sob medida e ambiente lúdico.</p>
+                                <a href="https://www.instagram.com/reel/DG3l9XrxuN3/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" class="galeria-btn">Ver Detalhes</a>
+                            </div>
+                        </div>
+                        <div class="galeria-info">
+                            <h4>Quarto infantil</h4>
+                            <div class="galeria-tags">
+                                <span class="tag">Espaço Lúdico</span>
+                                <span class="tag">Conforto e Segurança</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="galeria-item">
+                        <div class="galeria-image"
+                            style="background-image:  url(./Imagens/Sala.png); background-size: cover; background-position: center; background-repeat: no-repeat;">
+                            <div class="image-overlay">
+                                <h4>Sala de Estar</h4>
+                                <p>Sala de estar com estantes planejadas e painel de TV elegante.</p>
+                                <a href="https://www.instagram.com/reel/DSVWrKBEVBS/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" class="galeria-btn">Ver Detalhes</a>
+                            </div>
+                        </div>
+                        <div class="galeria-info">
+                            <h4>Sala de Estar</h4>
+                            <div class="galeria-tags">
+                                <span class="tag">Painel de TV</span>
+                                <span class="tag">Estantes Sob Medida</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="galeria-item">
+                        <div class="galeria-image"
+                            style="background-image:  url(./Imagens/Gourmet.jpg); background-size: cover; background-position: center; background-repeat: no-repeat;">
+                            <div class="image-overlay">
+                                <h4>Cozinha Moderna</h4>
+                                <p>Cozinha moderna com mobiliário exclusivo e acabamento sofisticado.</p>
+                                <a href="https://www.instagram.com/reel/DTVktBBkWrG/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" class="galeria-btn">Ver Detalhes</a>
+                            </div>
+                        </div>
+                        <div class="galeria-info">
+                            <h4>Cozinha Moderna</h4>
+                            <div class="galeria-tags">
+                                <span class="tag">Iluminação Integrada</span>
+                                <span class="tag">Churrasqueira</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="galeria-item">
+                        <div class="galeria-image"
+                            style="background-image: url(./Imagens/Banheiro.png); background-size: cover; background-position: center; background-repeat: no-repeat;">
+                            <div class="image-overlay">
+                                <h4>Balcão Planejado</h4>
+                                <p>Balcão planejado para escritório com organização funcional e estilo minimalista.</p>
+                                <a href="https://www.instagram.com/reel/DQrWS4wkUIX/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" class="galeria-btn">Ver Detalhes</a>
+                            </div>
+                        </div>
+                        <div class="galeria-info">
+                            <h4>Balcão Planejado</h4>
+                            <div class="galeria-tags">
+                                <span class="tag">Organização Funcional</span>
+                                <span class="tag">Minimalismo</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="galeria-item">
+                        <div class="galeria-image"
+                            style="background-image: url(./Imagens/Closet.jpg); background-size: cover; background-position: center; background-repeat: no-repeat;">
+                            <div class="image-overlay">
+                                <h4>Loja de Roupas</h4>
+                                <p>Loja de roupas com móveis personalizados, espelhos e sistema completo de organização.</p>
+                                <a href="https://www.instagram.com/reel/DGq6kHnxufr/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" class="galeria-btn">Ver Detalhes</a>
+                            </div>
+                        </div>
+                        <div class="galeria-info">
+                            <h4>Loja de Roupas</h4>
+                            <div class="galeria-tags">
+                                <span class="tag">Organização</span>
+                                <span class="tag">Estilo e Praticidade</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Processo -->
+        <section id="processo" class="section processo-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Nosso Processo</h2>
+                </div>
+
+                <div class="processo-steps">
+                    <div class="step">
+                        <div class="step-content">
+                            <div class="step-icon">
+                                <i class="fas fa-comments"></i>
+                            </div>
+                            <h3>Consulta Inicial</h3>
+                            <p>Conversamos para entender suas necessidades, preferências e orçamento.</p>
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-content">
+                            <div class="step-icon">
+                                <i class="fas fa-pencil-ruler"></i>
+                            </div>
+                            <h3>Projeto Personalizado</h3>
+                            <p>Criamos um projeto exclusivo em 3D para visualização prévia do ambiente.</p>
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-content">
+                            <div class="step-icon">
+                                <i class="fas fa-hammer"></i>
+                            </div>
+                            <h3>Fabricação</h3>
+                            <p>Execução do projeto com materiais de alta qualidade e atenção aos detalhes.</p>
+                        </div>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-content">
+                            <div class="step-icon">
+                                <i class="fas fa-truck-loading"></i>
+                            </div>
+                            <h3>Instalação</h3>
+                            <p>Montagem e instalação no local com garantia de perfeito acabamento.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Avaliações -->
+        <section class="section avaliacoes-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Depoimentos de Clientes</h2>
+                    <p class="section-subtitle">A excelência reconhecida por quem confia em nosso trabalho</p>
+                </div>
+
+                <div class="avaliacoes-grid">
+                    <!-- Avaliação 1 -->
+                    <div class="avaliacao-card">
+                        <div class="avaliacao-header">
+                            <div class="quote-mark">
+                                <i class="fas fa-quote-right"></i>
+                            </div>
+                            <div class="client-badge">
+                                <span class="badge-text">Cliente Satisfeito</span>
+                            </div>
+                        </div>
+
+                        <div class="avaliacao-content">
+                            <p class="avaliacao-text">
+                                Obrigada pelo trabalho incrível que fizeram , superou nossas expectativas, desde
+                                a entrega dos móveis, tudo muito bem embalado e montagem com ótimos
+                                profissionais !
+                                Tudo com muita dedicação , continuem brilhando mostrando toda excelência
+                                profissional, móveis de qualidade e tudo conforme o esperado . Obrigada.
+                            </p>
+
+                            <div class="rating-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+
+                        <div class="avaliacao-footer">
+                            <div class="client-profile">
+                                <div class="avatar-container">
+                                    <img src="https://lh3.googleusercontent.com/a/ACg8ocLrZMkrBAzpfKGhvEcX9O_zFJyos2WL6PSOhE72ZCmEYoXs8A=w72-h72-p-rp-mo-br100"
+                                        alt="Camila Benevides" class="client-avatar">
+                                    <div class="avatar-frame"></div>
+                                </div>
+                                <div class="client-info">
+                                    <h4 class="client-name">Camila Benevides</h4>
+                                    <p class="client-project">Cozinha Planejada | 2023</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Avaliação 2 -->
+                    <div class="avaliacao-card">
+                        <div class="avaliacao-header">
+                            <div class="quote-mark">
+                                <i class="fas fa-quote-right"></i>
+                            </div>
+                            <div class="client-badge">
+                                <span class="badge-text">Cliente Satisfeito</span>
+                            </div>
+                        </div>
+
+                        <div class="avaliacao-content">
+                            <p class="avaliacao-text">
+                                Realizei o meu sonho de comprar a minha cozinha planejada na Glam planejados! O
+                                atendimento foi excelente, com profissionais extremamente competentes e
+                                atenciosos desde
+                                o início até a execução final. Além disso, o pós-venda foi sensacional! Super
+                                indico a
+                                Glamplanejados para quem busca qualidade e serviço de excelência.
+                            </p>
+
+                            <div class="rating-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+
+                        <div class="avaliacao-footer">
+                            <div class="client-profile">
+                                <div class="avatar-container">
+                                    <img src="https://lh3.googleusercontent.com/a-/ALV-UjUPTtiGwb9t38sulG07RVDcHvCobFbaTLira2DHr35CxZM8Dhum=w108-h108-p-rp-mo-br100"
+                                        alt="Gabriela Oliveira Camara" class="client-avatar">
+                                    <div class="avatar-frame"></div>
+                                </div>
+                                <div class="client-info">
+                                    <h4 class="client-name">Gabriela Oliveira Camara</h4>
+                                    <p class="client-project">Cozinha Gourmet | 2023</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Avaliação 3 -->
+                    <div class="avaliacao-card">
+                        <div class="avaliacao-header">
+                            <div class="quote-mark">
+                                <i class="fas fa-quote-right"></i>
+                            </div>
+                            <div class="client-badge">
+                                <span class="badge-text">Cliente Satisfeito</span>
+                            </div>
+                        </div>
+
+                        <div class="avaliacao-content">
+                            <p class="avaliacao-text">
+                                Profissionalismo, credibilidade e excelência no atendimento são características
+                                desta
+                                empresa. Desde o primeiro contato até a conclusão e entrega do projeto tivemos
+                                toda
+                                assistência e suporte necessários para a transformação do nosso espaço. O
+                                empenho na
+                                satisfação total do cliente é sem dúvida o grande diferencial.
+                            </p>
+
+                            <div class="rating-stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+
+                        <div class="avaliacao-footer">
+                            <div class="client-profile">
+                                <div class="avatar-container">
+                                    <img src="https://lh3.googleusercontent.com/a/ACg8ocJ5SFiN7cCkwSv2ESn_pxebHmKYUG8dMxcD8joMscqAwd8O7A=w108-h108-p-rp-mo-br100"
+                                        alt="Iranilde Carvalho" class="client-avatar">
+                                    <div class="avatar-frame"></div>
+                                </div>
+                                <div class="client-info">
+                                    <h4 class="client-name">Iranilde Carvalho</h4>
+                                    <p class="client-project">Sala de Estar | 2024</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Indicadores de confiança -->
+                <div class="trust-indicators">
+                    <div class="trust-item">
+                        <div class="trust-number gold-text">4.9</div>
+                        <div class="trust-stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p class="trust-text">Avaliação Média</p>
+                    </div>
+                    <div class="trust-item">
+                        <div class="trust-number gold-text">+50</div>
+                        <p class="trust-text">Clientes Satisfeitos</p>
+                    </div>
+                </div>
+        </section>
+
+        <!-- Seção de Contato -->
+        <section id="contato" class="section contato-section">
+            <div class="container">
+                <div class="contato-grid">
+                    <div class="contato-info">
+                        <div class="section-header">
+                            <span class="section-subtitle">Vamos Conversar</span>
+                            <h2 class="section-title">Pronto para Transformar seu Espaço?</h2>
+                        </div>
+
+                        <p class="contato-desc">Entre em contato para um orçamento personalizado sem
+                            compromisso. Nossa
+                            equipe está pronta para ajudar você a criar o ambiente dos seus sonhos.</p>
+
+                        <div class="social-links">
+                            <a href="https://www.instagram.com/glamplanejados/" class="social-link">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="https://wa.me/5511980488299" class="social-link">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="hero-form">
+                        <div class="form-header">
+                        </div>
+                        <form id="mainForm" class="contact-form">
+                            <div class="form-group">
+                                <label for="nome">Nome completo </label>
+                                <input type="text" id="nome" name="nome" required placeholder="Seu nome completo">
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="whatsapp">WhatsApp </label>
+                                    <input type="tel" id="whatsapp" name="whatsapp" required
+                                        placeholder="(00) 00000-0000">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="email">E-mail </label>
+                                    <input type="email" id="email" name="email" required placeholder="seu@email.com">
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="cidade">Cidade </label>
+                                    <input type="text" id="cidade" name="cidade" required placeholder="Sua cidade">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="ambiente">Ambiente </label>
+                                    <select id="ambiente" name="ambiente" required>
+                                        <option value="" disabled selected>Selecione um ambiente</option>
+                                        <option value="cozinha">Cozinha</option>
+                                        <option value="quarto">Quarto</option>
+                                        <option value="sala">Sala</option>
+                                        <option value="espaco-gourmet">Espaço Gourmet</option>
+                                        <option value="casa-completa">Casa Completa</option>
+                                        <option value="outro">Outro</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="projeto">Sobre o projeto </label>
+                                <textarea id="projeto" name="projeto" rows="4" required
+                                    placeholder="Descreva seu projeto, ideias, medidas aproximadas e qualquer informação importante..."></textarea>
+                            </div>
+
+                            <button type="submit" class="submit-btn">
+                                <i class="fab fa-whatsapp"></i> Enviar para WhatsApp
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Seção do Mapa -->
+    <section class="section mapa-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Localização do Estabelecimento</h2>
+            </div>
+
+            <div class="mapa-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3658.074919410029!2d-46.44408192434306!3d-23.492550478827033!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94cef4e6f6b5c8e5%3A0x183eb1f79e6c06ef!2sAv.%20Mal.%20Tito%2C%201555%20-%20S%C3%A3o%20Miguel%20Paulista%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2008022-000!5e0!3m2!1spt-BR!2sbr!4v1705957612345!5m2!1spt-BR!2sbr"
+                    width="100%" height="400" style="border:0; border-radius: 10px;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade" title="Localização Glam Planejados">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-about">
+                    <div class="footer-logo-container">
+                        <h3 class="footer-logo">GLAM <span class="gold-text">PLANEJADOS</span></h3>
+                        <p class="footer-tagline">Móveis Planejados</p>
+                    </div>
+
+                    <p class="footer-description">
+                        Móveis planejados de luxo com design exclusivo e qualidade premium.
+                        Transformamos seus espaços com elegância e sofisticação.
+                    </p>
+                </div>
+
+                <div class="footer-nav">
+                    <h4 class="footer-title">Links Rápidos</h4>
+                    <ul class="footer-links">
+                        <li><a href="#sobre" class="footer-link">Sobre Nós</a></li>
+                        <li><a href="#galeria" class="footer-link">Galeria</a></li>
+                        <li><a href="#processo" class="footer-link">Processo</a></li>
+                        <li><a href="#contato" class="footer-link">Contato</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4 class="footer-title">Endereço e Contato</h4>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <p>Avenida Marechal Tito, 1555 - São Miguel Paulista, São Paulo - SP, 08022-000</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <p>(11) 98048-8299</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Glam Planejados. Todos os direitos reservados.</p>
+            <p class="footer-dev">Desenvolvido por <span class="gold-text">NwareLink</span>.</p>
+        </div>
+        </div>
+    </footer>
+
+    <!-- Botão de voltar ao topo -->
+    <button id="back-to-top" class="back-to-top-btn">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./Scripts/body.js"></script>
+    <script src="./Scripts/navbar.js"></script>
+    <script src="./Scripts/index.js"></script>
+</body>
+
+</html>
